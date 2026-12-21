@@ -28,7 +28,7 @@ vignette/    PDF guide to the workflow
 | Trimming | Trimmomatic | v.0.39 |
 | Alignment | HISAT2 | v.2.1.0 |
 | BAM processing | SAMtools | v.1.9 |
-| Counting | HTSeq-count | v.2.2.1 |
+| Counting | HTSeq | v.2.2.1 |
 | Statistics | R | v.4.5.1 |
 | Differential expression | DESeq2 | v1.48.1 |
 | Enrichment | clusterProfiler, msigdbr | v.4.16.0, v.26.1.1 |
