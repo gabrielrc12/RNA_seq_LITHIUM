@@ -56,7 +56,7 @@ The raw sequencing data and the sample-level clinical metadata come from the Mad
 
 ## Results
 
-`results/` contains gene-level statistics (log2 fold change, p-values, adjusted p-values), plots (volcano, MA, PCA, dispersion, heatmaps) and GSEA/ORA tables for each analysis (all patients, BD-I and BD-II).
+`results/` contains gene-level statistics (log2 fold change, p-values, adjusted p-values), plots (volcano, MA, PCA, dispersion, heatmaps) and GSEA/ORA tables for each analysis (all patients, BD-I and BD-II). Sample-level count tables are not included.
 
 ## Vignette
 
